@@ -1,4 +1,4 @@
-"""Mise à jour hebdomadaire de Droit au But, à lancer depuis la racine du dépôt.
+"""Mise à jour hebdomadaire de Droit essentiel, à lancer depuis la racine du dépôt.
   python3 maj/mise_a_jour.py                  télécharge les données (telecharger.py) puis reconstruit
   python3 maj/mise_a_jour.py --sortie DOSSIER   reconstruit à partir d'un dossier « sortie » déjà rempli
 Met à jour juris/*.json, maj/etat/ce_refs.json, maj/etat/piste_data.js et le bloc des données PISTE dans index.html,
@@ -11,7 +11,7 @@ MAJ = os.path.join(REPO, 'maj')
 ETAT = os.path.join(MAJ, 'etat')
 TRAV = os.path.join(MAJ, 'travail')
 if not os.path.exists(os.path.join(REPO, 'index.html')) or not os.path.isdir(MAJ):
-    sys.exit('À lancer depuis la racine du dépôt DroitAuBut')
+    sys.exit('À lancer depuis la racine du dépôt DroitEssentiel')
 
 def lire(p): return open(p, encoding='utf-8', newline='').read()
 def ecrire(p, s): open(p, 'w', encoding='utf-8', newline='').write(s)

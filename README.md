@@ -1,4 +1,8 @@
-# Droit au But
+# Droit essentiel
+
+**Tout droit à l'essentiel.** La boîte à outils du juriste, en formation ou en exercice.
+
+En ligne : https://vivy0664-lab.github.io/DroitEssentiel/
 
 Site de révision et de pratique du droit français : fiches par année et par matière, quiz, sujets corrigés, procédures, outils de calcul, codes (Code civil, Code pénal, Code du travail…) et jurisprudence consultables hors ligne.
 

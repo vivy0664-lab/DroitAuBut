@@ -9,7 +9,7 @@ import os, sys, json, time, io, re, zipfile, datetime, urllib.request, urllib.pa
 OUT = sys.argv[1].rstrip('/') + '/'
 ICI = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT + 'admin', exist_ok=True); os.makedirs(OUT + 'admin-caa', exist_ok=True)
-UA = {'User-Agent': 'DroitAuBut/1.0 (mise a jour hebdomadaire)'}
+UA = {'User-Agent': 'DroitEssentiel/1.0 (mise a jour hebdomadaire)'}
 etat = {}
 journal = open(OUT + 'mensuel.txt', 'w', encoding='utf-8')
 def log(m):

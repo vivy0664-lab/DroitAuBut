@@ -4,7 +4,7 @@ Identifiants PISTE lus dans PISTE_CLIENT_ID / PISTE_CLIENT_SECRET. Le texte affi
 import os, sys, json, re, html, urllib.request, urllib.parse
 
 def req(url, data, headers):
-    r = urllib.request.Request(url, data=data, headers=dict({'User-Agent': 'DroitAuBut/1.0'}, **headers))
+    r = urllib.request.Request(url, data=data, headers=dict({'User-Agent': 'DroitEssentiel/1.0'}, **headers))
     with urllib.request.urlopen(r, timeout=120) as resp: return resp.read()
 
 cid, sec = (os.environ.get(v, '').strip().strip('"\'').strip() for v in ('PISTE_CLIENT_ID', 'PISTE_CLIENT_SECRET'))
